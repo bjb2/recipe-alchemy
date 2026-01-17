@@ -1,3 +1,4 @@
+
 import { Item, RecipeBook } from './types';
 
 export const BASE_ITEMS: (Item & { unlockThreshold?: number })[] = [
@@ -394,7 +395,7 @@ export const RECIPES: RecipeBook = {
   'bake+ground_beef': 'meatballs',
   'beef+grill': 'steak',
   'beef+pan': 'pan_seared_steak',
-  'chocolate+dough': 'chocolate_chip_cookies',
+  'chocolate_dough_2+sugar': 'chocolate_chip_cookies',
   'dough+sugar': 'sugar_cookies',
   'bake+sugar_cookies': 'baked_cookies',
   'batter+chocolate': 'brownies',
@@ -402,7 +403,7 @@ export const RECIPES: RecipeBook = {
   'steamed_chicken+mayo_base': 'chicken_salad',
   'hard_boiled_egg+mayo_base': 'egg_salad',
   'steamed_chicken+lemon_juice': 'lemon_chicken',
-  'maxhed_potatoes+chopped_garlic': 'garlic_mash',
+  'mashed_potatoes+chopped_garlic': 'garlic_mash',
   'omelette+cheese': 'cheese_omelette',
   'fried_chicken+bread': 'chicken_sandwich',
   'boiled_potato+milk': 'potato_soup',
@@ -433,7 +434,6 @@ export const RECIPES: RecipeBook = {
   'tortilla+ground_beef': 'beef_taco',
   'tortilla+fish': 'fish_taco',
   'spaghetti+carbonara_base': 'carbonara',
-  // Fix duplicate recipe for 'dough+cheese' by changing 'ravioli' to require 'bechamel'
   'dough+bechamel': 'ravioli',
   'toast+diced_tomato': 'bruschetta',
   'cooked_rice+beef_broth_base': 'risotto',
